@@ -443,15 +443,15 @@ html{scroll-padding-top:104px}#solution-modal{z-index:10000}#pricing{background:
 <!-- Crewza -->
 <div class="bg-slate-800 rounded-2xl p-8 border border-slate-700 hover:border-cyan-500 transition-colors rft-lift rft-dark-card">
 <div class="h-16 mb-6 flex items-center"><div class="inline-flex items-center h-16 rounded-xl px-4 py-2 bg-white"><img src="assets/crewza-logo.png" alt="CREWZA logo" class="h-12 max-h-12 w-auto object-contain"/></div></div>
-<h4 class="text-xl font-bold mb-3">Photographer Booking App</h4>
-<p class="text-slate-400 mb-6">A seamless platform connecting clients with top-tier photographers. Featuring real-time availability, portfolio showcases, and instant bookings.</p>
+<h4 class="text-xl font-bold mb-3">Event-Day Creatives Marketplace</h4>
+<p class="text-slate-400 mb-6">CREWZA: a booking marketplace for event-day creatives, including photographers, makeup artists, nail artists, mehendi artists, saree drapists and UGC creators.</p>
 <a class="text-cyan-400 font-medium hover:text-cyan-300 flex items-center gap-2" href="/#contact">Enquire now <i class="fa-solid fa-arrow-right"></i></a>
 </div>
 <!-- Pulseo -->
 <div class="bg-slate-800 rounded-2xl p-8 border border-slate-700 hover:border-blue-500 transition-colors rft-lift rft-dark-card">
 <div class="h-16 mb-6 flex items-center"><div class="inline-flex items-center h-16 rounded-xl px-4 py-2 bg-[#121118] border border-slate-700"><img src="assets/pulseo-logo.png" alt="PULSEO logo" class="h-10 max-h-12 w-auto object-contain"/></div></div>
-<h4 class="text-xl font-bold mb-3">Social Nightlife App</h4>
-<p class="text-slate-400 mb-6">PULSEO: a social app for party and nightlife matching, discovery and live events.</p>
+<h4 class="text-xl font-bold mb-3">Social &amp; Events App</h4>
+<p class="text-slate-400 mb-6">PULSEO: a social and events app that helps adults find partymates and event groups.</p>
 <a class="text-blue-400 font-medium hover:text-blue-300 flex items-center gap-2" href="/#contact">Enquire now <i class="fa-solid fa-arrow-right"></i></a>
 </div>
 <!-- Thoovitickets -->
@@ -573,7 +573,7 @@ html{scroll-padding-top:104px}#solution-modal{z-index:10000}#pricing{background:
 <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center text-xl"><i class="fa-solid fa-envelope"></i></div>
 <div>
 <h4 class="font-bold text-lg">Email Us</h4>
-<p class="text-blue-200"><a href="mailto:raplotechnologies@gmail.com">raplotechnologies@gmail.com</a></p>
+<p class="text-blue-200"><a href="mailto:info@raplotechnologies.com">info@raplotechnologies.com</a></p>
 </div>
 </div>
 </div>
@@ -643,7 +643,7 @@ html{scroll-padding-top:104px}#solution-modal{z-index:10000}#pricing{background:
 <h4 class="text-white font-semibold mb-4">Contact</h4>
 <ul class="space-y-3 text-sm">
 <li class="flex items-start gap-2"><i class="fa-solid fa-location-dot mt-1 text-slate-500"></i><span>Shollinganallur, Chennai<br/>Vadavalli, Coimbatore</span></li>
-<li class="flex items-start gap-2"><i class="fa-solid fa-envelope mt-1 text-slate-500"></i><a class="hover:text-white transition-colors break-all" href="mailto:raplotechnologies@gmail.com">raplotechnologies@gmail.com</a></li>
+<li class="flex items-start gap-2"><i class="fa-solid fa-envelope mt-1 text-slate-500"></i><a class="hover:text-white transition-colors break-all" href="mailto:info@raplotechnologies.com">info@raplotechnologies.com</a></li>
 <li><a class="inline-block mt-1 bg-primary text-white px-5 py-2 rounded-full font-medium hover:bg-secondary transition-colors" href="/#contact">Get a Quote</a></li>
 </ul>
 </div>
@@ -760,7 +760,7 @@ html{scroll-padding-top:104px}#solution-modal{z-index:10000}#pricing{background:
             e.preventDefault();
             const v = id => document.getElementById(id).value;
             const body = ['Name: '+v('name'),'Phone: '+v('phone'),'Project: '+v('project-type'),'Details: '+v('details')].join('\n');
-            const mailto = 'mailto:raplotechnologies@gmail.com?subject='+encodeURIComponent('Project enquiry — RAPLO Technologies LLP')+'&body='+encodeURIComponent(body);
+            const mailto = 'mailto:info@raplotechnologies.com?subject='+encodeURIComponent('Project enquiry — RAPLO Technologies LLP')+'&body='+encodeURIComponent(body);
             const btn = quoteForm.querySelector('button[type="submit"]'); const btnHTML = btn.innerHTML;
             const show = (ok, msg) => { formStatus.textContent = msg; formStatus.classList.remove('hidden','text-green-600','text-red-600'); formStatus.classList.add(ok?'text-green-600':'text-red-600','font-semibold'); };
             btn.disabled = true; btn.innerHTML = 'Sending…'; formStatus.classList.add('hidden');
