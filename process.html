@@ -831,7 +831,7 @@ html{scroll-padding-top:104px}#solution-modal{z-index:10000}#pricing{background:
 <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center text-xl"><i class="fa-solid fa-envelope"></i></div>
 <div>
 <h4 class="font-bold text-lg">Email Us</h4>
-<p class="text-blue-200"><a href="mailto:raplotechnologies@gmail.com">raplotechnologies@gmail.com</a></p>
+<p class="text-blue-200"><a href="mailto:info@raplotechnologies.com">info@raplotechnologies.com</a></p>
 </div>
 </div>
 </div>
@@ -901,7 +901,7 @@ html{scroll-padding-top:104px}#solution-modal{z-index:10000}#pricing{background:
 <h4 class="text-white font-semibold mb-4">Contact</h4>
 <ul class="space-y-3 text-sm">
 <li class="flex items-start gap-2"><i class="fa-solid fa-location-dot mt-1 text-slate-500"></i><span>Shollinganallur, Chennai<br/>Vadavalli, Coimbatore</span></li>
-<li class="flex items-start gap-2"><i class="fa-solid fa-envelope mt-1 text-slate-500"></i><a class="hover:text-white transition-colors break-all" href="mailto:raplotechnologies@gmail.com">raplotechnologies@gmail.com</a></li>
+<li class="flex items-start gap-2"><i class="fa-solid fa-envelope mt-1 text-slate-500"></i><a class="hover:text-white transition-colors break-all" href="mailto:info@raplotechnologies.com">info@raplotechnologies.com</a></li>
 <li><a class="inline-block mt-1 bg-primary text-white px-5 py-2 rounded-full font-medium hover:bg-secondary transition-colors" href="/#contact">Get a Quote</a></li>
 </ul>
 </div>
@@ -1018,7 +1018,7 @@ html{scroll-padding-top:104px}#solution-modal{z-index:10000}#pricing{background:
             e.preventDefault();
             const v = id => document.getElementById(id).value;
             const body = ['Name: '+v('name'),'Phone: '+v('phone'),'Project: '+v('project-type'),'Details: '+v('details')].join('\n');
-            const mailto = 'mailto:raplotechnologies@gmail.com?subject='+encodeURIComponent('Project enquiry — RAPLO Technologies LLP')+'&body='+encodeURIComponent(body);
+            const mailto = 'mailto:info@raplotechnologies.com?subject='+encodeURIComponent('Project enquiry — RAPLO Technologies LLP')+'&body='+encodeURIComponent(body);
             const btn = quoteForm.querySelector('button[type="submit"]'); const btnHTML = btn.innerHTML;
             const show = (ok, msg) => { formStatus.textContent = msg; formStatus.classList.remove('hidden','text-green-600','text-red-600'); formStatus.classList.add(ok?'text-green-600':'text-red-600','font-semibold'); };
             btn.disabled = true; btn.innerHTML = 'Sending…'; formStatus.classList.add('hidden');
